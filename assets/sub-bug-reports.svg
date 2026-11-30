@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="34" viewBox="0 0 240 34" role="img" aria-label="Bug Reports">
+  <text x="120" y="20" text-anchor="middle" fill="#FFE500"
+        font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="19" font-weight="700">Bug Reports</text>
+  <polygon points="57,28 187,28 183,32 53,32" fill="#FFE500"/>
+</svg>

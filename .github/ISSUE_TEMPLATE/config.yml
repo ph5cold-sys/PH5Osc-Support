@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discord community
+    url: https://discord.gg/dgyFyTUC5
+    about: Quick questions, setup help and chat with other PH5Osc users.
+  - name: Email support
+    url: mailto:support@ph5cold.top
+    about: Licensing or account problems. Never post your licence key in a public issue.
+  - name: PH5Osc product page
+    url: https://ph5cold.top/PH5Osc/ph5osc.html
+    about: Features, pricing, downloads and the end user licence agreement.

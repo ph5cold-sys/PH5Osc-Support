@@ -1,0 +1,119 @@
+name: Bug report
+description: Report a problem with PH5Osc
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug — it genuinely helps.
+
+        **Before you continue:**
+        - Search the [existing issues](https://github.com/ph5cold-sys/PH5Osc-Support/issues) so we do not chase the same problem twice.
+        - Make sure you are on the latest version of PH5Osc.
+
+        > **Do not include your licence key, order ID, email address or any other personal details.** For account and licensing problems, email support@ph5cold.top instead.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What went wrong?
+      description: A short summary of the problem.
+      placeholder: The waveform freezes as soon as I open a second section.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact steps that trigger the bug.
+      placeholder: |
+        1. Open a project with 4 audio tracks
+        2. Insert PH5Osc on each track
+        3. Create a second section
+        4. Press play
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      placeholder: All four waveforms keep scrolling smoothly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      placeholder: The display freezes after the first bar.
+    validations:
+      required: true
+
+  - type: input
+    id: ph5osc-version
+    attributes:
+      label: PH5Osc version
+      placeholder: e.g. 1.0.0 (shown in the plugin's About panel)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Plugin format
+      options:
+        - VST3
+        - AU
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: daw
+    attributes:
+      label: DAW and version
+      placeholder: e.g. Logic Pro 11.1, Ableton Live 12.1, Reaper 7.2
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: e.g. macOS 14.6 Sonoma
+    validations:
+      required: true
+
+  - type: dropdown
+    id: cpu
+    attributes:
+      label: CPU
+      options:
+        - Apple Silicon
+        - Intel
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, recordings or crash logs
+      description: Drag and drop files here, or paste log text. Redact anything personal first.
+      placeholder: Drag files here or paste text.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: I am running the latest version of PH5Osc.
+          required: true
+        - label: This report contains no licence keys, order IDs or personal information.
+          required: true

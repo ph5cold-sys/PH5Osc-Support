@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement for PH5Osc
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests are welcome. Please check the [existing issues](https://github.com/ph5cold-sys/PH5Osc-Support/issues) first in case someone already asked for it.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the workflow or situation, not only the feature you have in mind.
+      placeholder: When I mix drums I cannot tell which section a waveform belongs to without switching tabs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your proposed solution
+      placeholder: Show the section name in a corner of each track row.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you have considered
+      placeholder: Colouring each section differently, or a compact section list.
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context
+      description: Mockups, references, examples from other plugins — anything that makes the idea easier to picture.
+    validations:
+      required: false
